@@ -1,1 +1,1286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Shared Dream Foundation | ashareddream.bond</title>
+  <meta name="description" content="Official website of A Shared Dream Foundation (EIN: 45-4026946), a Brooklyn, NY 501(c)(3) nonprofit dedicated to creating unforgettable experiences for children facing serious challenges." />
 
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Playfair Display & Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Outfit', 'system-ui', 'sans-serif'],
+            display: ['Playfair Display', 'Georgia', 'serif'],
+          },
+          colors: {
+            plum: {
+              950: '#1D1229',
+              900: '#2D1E3E',
+              800: '#3E2A54',
+              700: '#533970',
+              200: '#DFD6EA',
+              100: '#F2EEF7',
+              50: '#F8F6FB',
+            },
+            coral: {
+              700: '#BD4C37',
+              600: '#D45A43',
+              500: '#E86F58',
+              100: '#FDECE8',
+              50: '#FFF6F4',
+            },
+            sage: {
+              700: '#2A5E50',
+              600: '#3A7D6B',
+              500: '#4C9682',
+              100: '#E5F2EE',
+              50: '#F2F9F7',
+            },
+            ivory: {
+              200: '#EAE4D8',
+              100: '#F4EFE6',
+              50: '#FBF9F5',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Smooth page view transition */
+    .page-view {
+      display: none;
+      animation: pageReveal 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    .page-view.active {
+      display: block;
+    }
+    @keyframes pageReveal {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    /* Delicate botanical meadow grid texture */
+    .meadow-mesh {
+      background-image:
+        radial-gradient(circle at 12% 18%, rgba(232, 111, 88, 0.08) 0%, transparent 38%),
+        radial-gradient(circle at 88% 22%, rgba(58, 125, 107, 0.09) 0%, transparent 40%),
+        radial-gradient(rgba(45, 30, 62, 0.06) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 24px 24px;
+    }
+    /* Architectural Arch Frame for Hero Image */
+    .arch-frame {
+      border-radius: 180px 180px 32px 32px;
+    }
+    @media (max-width: 640px) {
+      .arch-frame {
+        border-radius: 110px 110px 24px 24px;
+      }
+    }
+  </style>
+</head>
+<body class="bg-ivory-50 text-plum-900 font-sans antialiased flex flex-col min-h-screen selection:bg-coral-100 selection:text-coral-700">
+
+  <!-- Subtle Top Official Credentials Bar -->
+  <div class="bg-plum-900 text-plum-100 text-xs py-2 px-4 border-b border-plum-800">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-1.5 text-center sm:text-left">
+      <div class="flex flex-wrap items-center justify-center sm:justify-start gap-x-3 gap-y-1">
+        <span class="inline-flex items-center gap-1.5 font-semibold tracking-wide text-white uppercase">
+          <span class="w-2 h-2 rounded-full bg-coral-500"></span>
+          A Shared Dream Foundation
+        </span>
+        <span class="hidden md:inline text-plum-700">&bull;</span>
+        <span class="text-plum-200">501(c)(3) Nonprofit &bull; EIN: <strong class="text-white font-mono">45-4026946</strong></span>
+      </div>
+      <div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
+        <a href="mailto:media@ashareddream.bond" class="text-coral-100 hover:text-white underline decoration-coral-500 underline-offset-2 transition">
+          media@ashareddream.bond
+        </a>
+        <span class="hidden lg:inline text-plum-200/80">315 FLATBUSH AVE SUITE 113, BROOKLYN NY 11217</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Glassmorphic Pill Navigation Header -->
+  <header class="sticky top-0 z-40 pt-3 pb-2 px-4 sm:px-6 lg:px-8 pointer-events-none">
+    <div class="max-w-7xl mx-auto pointer-events-auto">
+      <div class="bg-white/90 backdrop-blur-xl border border-plum-200/80 rounded-full px-4 sm:px-6 h-16 sm:h-[4.5rem] flex items-center justify-between shadow-lg shadow-plum-900/5">
+
+        <!-- Brand Mark & Title -->
+        <a href="#home" data-route="home" class="nav-link flex items-center gap-3 group focus:outline-none">
+          <div class="w-10 h-10 rounded-full bg-gradient-to-br from-plum-900 to-plum-700 group-hover:from-coral-500 group-hover:to-coral-600 transition-all flex items-center justify-center text-white shadow-sm shrink-0">
+            <!-- Botanical Sparkle & Star SVG Emblem -->
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z" />
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-display font-bold text-base sm:text-lg tracking-tight text-plum-900 leading-none">
+              A Shared Dream
+            </span>
+            <span class="font-semibold text-[10px] tracking-[0.18em] text-sage-600 uppercase mt-1">
+              Foundation &bull; Brooklyn, NY
+            </span>
+          </div>
+        </a>
+
+        <!-- Centered Pill Navigation Links -->
+        <nav class="hidden md:flex items-center bg-plum-50/90 border border-plum-100 rounded-full p-1 gap-1" aria-label="Primary Navigation">
+          <a href="#home" data-route="home" class="nav-link px-4 py-1.5 rounded-full text-sm font-semibold transition-all">
+            Home
+          </a>
+          <a href="#about" data-route="about" class="nav-link px-4 py-1.5 rounded-full text-sm font-semibold transition-all">
+            About Us
+          </a>
+          <a href="#contact" data-route="contact" class="nav-link px-4 py-1.5 rounded-full text-sm font-semibold transition-all">
+            Contact Us
+          </a>
+          <a href="#privacy" data-route="privacy" class="nav-link px-4 py-1.5 rounded-full text-sm font-semibold transition-all">
+            Privacy Policy
+          </a>
+          <a href="#terms" data-route="terms" class="nav-link px-4 py-1.5 rounded-full text-sm font-semibold transition-all">
+            Terms of Use
+          </a>
+        </nav>
+
+        <!-- Coral Sunset Pill CTA -->
+        <div class="hidden md:flex items-center">
+          <a href="#contact" data-route="contact" class="nav-link inline-flex items-center gap-2 bg-coral-500 hover:bg-coral-600 text-white text-sm font-semibold px-5 py-2.5 rounded-full shadow-sm hover:shadow transition-all">
+            <span>Nominate a Child</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+            </svg>
+          </a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden inline-flex items-center justify-center p-2.5 rounded-full text-plum-900 hover:bg-plum-100 focus:outline-none focus:ring-2 focus:ring-plum-800">
+          <span class="sr-only">Toggle navigation menu</span>
+          <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Mobile Navigation Dropdown Card -->
+      <div id="mobile-menu" class="hidden md:hidden mt-2 bg-white/95 backdrop-blur-xl border border-plum-200 rounded-3xl p-3 space-y-1 shadow-xl">
+        <a href="#home" data-route="home" class="nav-link mobile-nav-item block px-4 py-3 rounded-2xl text-base font-semibold">
+          Home
+        </a>
+        <a href="#about" data-route="about" class="nav-link mobile-nav-item block px-4 py-3 rounded-2xl text-base font-semibold">
+          About Us
+        </a>
+        <a href="#contact" data-route="contact" class="nav-link mobile-nav-item block px-4 py-3 rounded-2xl text-base font-semibold">
+          Contact Us
+        </a>
+        <a href="#privacy" data-route="privacy" class="nav-link mobile-nav-item block px-4 py-3 rounded-2xl text-base font-semibold">
+          Privacy Policy
+        </a>
+        <a href="#terms" data-route="terms" class="nav-link mobile-nav-item block px-4 py-3 rounded-2xl text-base font-semibold">
+          Terms of Use
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="flex-grow">
+
+    <!-- =========================================================
+         PAGE 1: HOME
+         ========================================================= -->
+    <section id="page-home" class="page-view active" aria-labelledby="home-heading">
+
+      <!-- Asymmetrical Bento-Style Sunrise Meadow Hero -->
+      <div class="relative meadow-mesh pt-6 sm:pt-10 pb-16 sm:pb-24 border-b border-ivory-200 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+            <!-- Left Column: Editorial Headline & Dual CTAs -->
+            <div class="lg:col-span-7 space-y-6">
+              <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-sage-100 border border-sage-500/25 text-xs sm:text-sm font-semibold text-sage-700">
+                <span class="w-2 h-2 rounded-full bg-sage-600"></span>
+                <span>Brooklyn, NY 501(c)(3) Nonprofit &bull; EIN: 45-4026946</span>
+              </div>
+
+              <h1 id="home-heading" class="font-display text-4xl sm:text-5xl lg:text-[3.65rem] font-bold tracking-tight leading-[1.12] text-plum-900">
+                Creating Unforgettable Experiences for Children Facing <span class="italic text-coral-500">Serious Challenges</span>
+              </h1>
+
+              <p class="text-base sm:text-lg text-plum-800/90 leading-relaxed max-w-2xl">
+                <strong>A Shared Dream Foundation</strong> crafts deeply personal, joy-filled adventures, creative workshops, and family respite moments for children navigating medical diagnoses and life adversity—giving every child space to laugh, wonder, and simply be a kid.
+              </p>
+
+              <div class="flex flex-col sm:flex-row gap-3.5 pt-2">
+                <a href="#contact" data-route="contact" class="nav-link inline-flex items-center justify-center gap-2 bg-coral-500 hover:bg-coral-600 text-white font-semibold px-7 py-4 rounded-full shadow-md hover:shadow-lg transition-all">
+                  <span>Share a Child's Dream</span>
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                  </svg>
+                </a>
+                <a href="#about" data-route="about" class="nav-link inline-flex items-center justify-center gap-2 bg-white hover:bg-plum-50 text-plum-900 border border-plum-200 font-semibold px-7 py-4 rounded-full shadow-sm transition-all">
+                  <span>Explore Our Mission</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Right Column: Arch-Framed Joyful Photography + Overlapping Floating Badges -->
+            <div class="lg:col-span-5">
+              <div class="relative mx-auto max-w-md lg:max-w-none">
+                <!-- Arch Image Frame -->
+                <div class="arch-frame overflow-hidden shadow-2xl border-[6px] border-white bg-gradient-to-br from-sage-600 to-plum-900 aspect-[4/5] relative">
+                  <img
+                    src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=1000&q=80"
+                    alt="Smiling child enjoying an uplifting outdoor celebration filled with joy and wonder"
+                    class="w-full h-full object-cover"
+                    onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+                  />
+                  <!-- Graceful Fallback Illustration -->
+                  <div class="hidden w-full h-full flex flex-col items-center justify-center text-white p-8 text-center">
+                    <svg class="w-16 h-16 text-coral-500 mb-3" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z" />
+                    </svg>
+                    <p class="font-display text-2xl font-bold">Joyful Childhood Memories</p>
+                    <p class="text-sm text-plum-100 mt-2">Creative Arts &bull; Nature Adventures &bull; Family Respite</p>
+                  </div>
+                </div>
+
+                <!-- Floating Top-Right Pill Badge -->
+                <div class="hidden sm:flex items-center gap-2.5 absolute top-6 -right-4 bg-white/95 backdrop-blur-md px-4 py-2.5 rounded-full shadow-lg border border-plum-100">
+                  <span class="w-3 h-3 rounded-full bg-sage-600 animate-pulse"></span>
+                  <span class="text-xs font-bold text-plum-900">100% Free for Families</span>
+                </div>
+
+                <!-- Floating Bottom-Left Impact Card -->
+                <div class="sm:absolute sm:-bottom-6 sm:-left-6 mt-4 sm:mt-0 bg-plum-900 text-white rounded-3xl p-5 shadow-xl border border-plum-700 max-w-xs">
+                  <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-2xl bg-coral-500 flex items-center justify-center shrink-0">
+                      <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                      </svg>
+                    </div>
+                    <div>
+                      <p class="text-[11px] uppercase tracking-wider text-coral-100 font-bold">Tailored Care</p>
+                      <p class="font-display text-base font-bold text-white">Every Dream Custom-Built</p>
+                    </div>
+                  </div>
+                  <p class="text-xs text-plum-100 mt-2.5 leading-relaxed">
+                    Designed around each child's medical comfort, accessibility needs, and biggest wishes.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Horizontal 3-Card Quick-Stat Ribbon Underneath Hero -->
+          <div class="grid sm:grid-cols-3 gap-4 sm:gap-6 mt-14 sm:mt-20">
+            <div class="bg-white rounded-3xl p-6 border border-plum-100 shadow-sm flex items-center gap-4">
+              <div class="w-12 h-12 rounded-2xl bg-coral-100 text-coral-700 flex items-center justify-center shrink-0 font-display font-bold text-xl">
+                01
+              </div>
+              <div>
+                <p class="text-xs font-bold uppercase tracking-wider text-plum-700">Zero Cost to Families</p>
+                <p class="font-display font-bold text-lg text-plum-900">Fully Sponsored Experiences</p>
+              </div>
+            </div>
+
+            <div class="bg-plum-100/75 rounded-3xl p-6 border border-plum-200/70 shadow-sm flex items-center gap-4">
+              <div class="w-12 h-12 rounded-2xl bg-plum-900 text-white flex items-center justify-center shrink-0 font-display font-bold text-xl">
+                02
+              </div>
+              <div>
+                <p class="text-xs font-bold uppercase tracking-wider text-plum-700">Brooklyn Headquarters</p>
+                <p class="font-display font-bold text-lg text-plum-900">315 Flatbush Ave, NY 11217</p>
+              </div>
+            </div>
+
+            <div class="bg-sage-50 rounded-3xl p-6 border border-sage-500/20 shadow-sm flex items-center gap-4">
+              <div class="w-12 h-12 rounded-2xl bg-sage-600 text-white flex items-center justify-center shrink-0 font-display font-bold text-xl">
+                03
+              </div>
+              <div>
+                <p class="text-xs font-bold uppercase tracking-wider text-sage-700">Verified Public Charity</p>
+                <p class="font-display font-bold text-lg text-plum-900">501(c)(3) EIN: 45-4026946</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Editorial Alternating & Tinted Dream Pillars Grid -->
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+        <div class="text-center max-w-2xl mx-auto mb-14">
+          <span class="inline-block text-xs font-bold uppercase tracking-[0.18em] text-coral-600 mb-2">Our Programs</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold text-plum-900 mb-3">
+            Four Ways We Bring Dreams to Life
+          </h2>
+          <p class="text-plum-800/85 text-base">
+            Thoughtfully crafted, accessible, and deeply personal experiences designed to uplift children and bring families closer together.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6 lg:gap-8">
+          <!-- Pillar 1: Horizontal Editorial Card (Lavender Tint) -->
+          <article class="bg-plum-100/70 rounded-3xl overflow-hidden border border-plum-200/80 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 grid sm:grid-cols-12">
+            <div class="sm:col-span-5 h-56 sm:h-auto bg-gradient-to-br from-coral-500 to-plum-900 relative overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=800&q=80"
+                alt="Colorful art brushes and creative painting supplies inspiring young imaginations"
+                class="w-full h-full object-cover"
+                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+              />
+              <div class="hidden w-full h-full flex items-center justify-center text-white p-4">
+                <svg class="w-12 h-12" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z" />
+                </svg>
+              </div>
+            </div>
+            <div class="sm:col-span-7 p-6 sm:p-7 flex flex-col justify-center">
+              <span class="text-xs font-bold uppercase tracking-wider text-coral-600 mb-1.5">01 &bull; Creative Expression</span>
+              <h3 class="font-display text-xl font-bold text-plum-900 mb-2.5">Creative Arts &amp; Music</h3>
+              <p class="text-sm text-plum-800/90 leading-relaxed">
+                Private studio sessions, adaptive painting workshops, and musical instrument mentorships that empower children to express their imagination freely.
+              </p>
+            </div>
+          </article>
+
+          <!-- Pillar 2: Horizontal Editorial Card (Soft Sage Tint) -->
+          <article class="bg-sage-50 rounded-3xl overflow-hidden border border-sage-500/20 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 grid sm:grid-cols-12">
+            <div class="sm:col-span-5 h-56 sm:h-auto bg-gradient-to-br from-sage-600 to-plum-900 relative overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1472162072942-cd5147eb3902?auto=format&fit=crop&w=800&q=80"
+                alt="Children exploring sunlit nature trails and outdoor park adventures"
+                class="w-full h-full object-cover"
+                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+              />
+              <div class="hidden w-full h-full flex items-center justify-center text-white p-4">
+                <svg class="w-12 h-12" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945" />
+                </svg>
+              </div>
+            </div>
+            <div class="sm:col-span-7 p-6 sm:p-7 flex flex-col justify-center">
+              <span class="text-xs font-bold uppercase tracking-wider text-sage-700 mb-1.5">02 &bull; Botanical Discovery</span>
+              <h3 class="font-display text-xl font-bold text-plum-900 mb-2.5">Outdoor &amp; Nature Adventures</h3>
+              <p class="text-sm text-plum-800/90 leading-relaxed">
+                Accessible botanical garden visits, waterfront boat rides, wildlife encounters, and nature outings tailored for every mobility level.
+              </p>
+            </div>
+          </article>
+
+          <!-- Pillar 3: Horizontal Editorial Card (Pure White) -->
+          <article class="bg-white rounded-3xl overflow-hidden border border-ivory-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 grid sm:grid-cols-12">
+            <div class="sm:col-span-5 h-56 sm:h-auto bg-gradient-to-br from-coral-600 to-plum-900 relative overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=800&q=80"
+                alt="Festive balloons and joyful milestone celebration decorations"
+                class="w-full h-full object-cover"
+                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+              />
+              <div class="hidden w-full h-full flex items-center justify-center text-white p-4">
+                <svg class="w-12 h-12" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+                </svg>
+              </div>
+            </div>
+            <div class="sm:col-span-7 p-6 sm:p-7 flex flex-col justify-center">
+              <span class="text-xs font-bold uppercase tracking-wider text-coral-600 mb-1.5">03 &bull; Joyful Milestones</span>
+              <h3 class="font-display text-xl font-bold text-plum-900 mb-2.5">Dream Day Celebrations</h3>
+              <p class="text-sm text-plum-800/90 leading-relaxed">
+                Custom-crafted milestone days—from superhero adventures and museum takeovers to personalized birthday celebrations full of wonder.
+              </p>
+            </div>
+          </article>
+
+          <!-- Pillar 4: Horizontal Editorial Card (Warm Coral Tint) -->
+          <article class="bg-coral-50 rounded-3xl overflow-hidden border border-coral-500/20 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 grid sm:grid-cols-12">
+            <div class="sm:col-span-5 h-56 sm:h-auto bg-gradient-to-br from-plum-700 to-plum-950 relative overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=800&q=80"
+                alt="Parent and child sharing a warm, peaceful moment outdoors together"
+                class="w-full h-full object-cover"
+                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+              />
+              <div class="hidden w-full h-full flex items-center justify-center text-white p-4">
+                <svg class="w-12 h-12" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                </svg>
+              </div>
+            </div>
+            <div class="sm:col-span-7 p-6 sm:p-7 flex flex-col justify-center">
+              <span class="text-xs font-bold uppercase tracking-wider text-plum-700 mb-1.5">04 &bull; Family Togetherness</span>
+              <h3 class="font-display text-xl font-bold text-plum-900 mb-2.5">Family Respite Getaways</h3>
+              <p class="text-sm text-plum-800/90 leading-relaxed">
+                Stress-free weekend stays, cultural outings, and family dining experiences giving parents and siblings room to reconnect away from hospital routines.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Upgraded Interactive Dream Experience Explorer (Split Visual Preview Card) -->
+      <div class="bg-plum-100/60 border-y border-plum-200/70 py-16 sm:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-10 gap-6">
+            <div class="max-w-2xl">
+              <span class="inline-block text-xs font-bold uppercase tracking-widest text-sage-700 bg-sage-100 px-3.5 py-1 rounded-full mb-2.5">
+                Interactive Experience Explorer
+              </span>
+              <h2 class="font-display text-3xl sm:text-4xl font-bold text-plum-900">
+                Preview How We Customize Each Dream
+              </h2>
+            </div>
+
+            <!-- Horizontal Pill Tab Bar -->
+            <div class="flex flex-wrap gap-2 bg-white p-1.5 rounded-full border border-plum-200 shadow-sm" role="tablist" aria-label="Dream Experience Explorer Tabs">
+              <button type="button" data-exp="arts" class="exp-tab px-4 py-2 rounded-full text-xs sm:text-sm font-bold transition bg-plum-900 text-white">
+                Creative Arts
+              </button>
+              <button type="button" data-exp="nature" class="exp-tab px-4 py-2 rounded-full text-xs sm:text-sm font-bold transition text-plum-800 hover:bg-plum-50">
+                Outdoor &amp; Nature
+              </button>
+              <button type="button" data-exp="celebrations" class="exp-tab px-4 py-2 rounded-full text-xs sm:text-sm font-bold transition text-plum-800 hover:bg-plum-50">
+                Dream Days
+              </button>
+              <button type="button" data-exp="respite" class="exp-tab px-4 py-2 rounded-full text-xs sm:text-sm font-bold transition text-plum-800 hover:bg-plum-50">
+                Family Respite
+              </button>
+            </div>
+          </div>
+
+          <!-- Split Visual Preview Card -->
+          <div class="bg-white rounded-3xl overflow-hidden border border-plum-200/80 shadow-xl grid lg:grid-cols-12">
+            <!-- Left Visual Photo Pane -->
+            <div class="lg:col-span-5 relative min-h-[260px] sm:min-h-[340px] bg-gradient-to-br from-plum-800 to-sage-700">
+              <img
+                id="exp-image"
+                src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=900&q=80"
+                alt="Creative Arts Dream Experience Preview"
+                class="w-full h-full object-cover transition-opacity duration-300"
+                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+              />
+              <div class="hidden w-full h-full flex flex-col items-center justify-center text-white p-8 text-center">
+                <p class="font-display text-2xl font-bold">Tailored Dream Experience</p>
+                <p class="text-sm text-plum-100 mt-1">A Shared Dream Foundation</p>
+              </div>
+              <div class="absolute bottom-4 left-4 right-4 bg-plum-950/80 backdrop-blur-md text-white px-4 py-3 rounded-2xl border border-white/15 flex items-center justify-between text-xs">
+                <span><strong>A Shared Dream Foundation</strong></span>
+                <span class="font-mono text-coral-100">EIN: 45-4026946</span>
+              </div>
+            </div>
+
+            <!-- Right Program Breakdown & Direct Trigger -->
+            <div class="lg:col-span-7 p-6 sm:p-10 flex flex-col justify-between space-y-6">
+              <div class="space-y-4">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <span id="exp-badge" class="inline-block px-3.5 py-1 rounded-full bg-coral-100 text-coral-700 text-xs font-bold uppercase tracking-wider">
+                    Creative Spark
+                  </span>
+                  <span class="text-xs font-semibold text-sage-700">All Accommodations Included</span>
+                </div>
+
+                <h3 id="exp-title" class="font-display font-bold text-2xl sm:text-3xl text-plum-900">
+                  Private Art &amp; Music Discovery Workshops
+                </h3>
+
+                <p id="exp-desc" class="text-sm sm:text-base text-plum-800/90 leading-relaxed">
+                  Children collaborate one-on-one with local Brooklyn artists, musicians, and storytellers—receiving custom art kits, adaptive instruments, and framed keepsakes of their creations.
+                </p>
+
+                <div class="pt-1">
+                  <p class="text-xs font-bold uppercase tracking-wider text-plum-700 mb-2.5">What's Included for Every Family:</p>
+                  <div id="exp-highlights" class="flex flex-wrap gap-2">
+                    <span class="px-3.5 py-1.5 rounded-full bg-plum-50 border border-plum-100 text-plum-900 text-xs font-semibold">1-on-1 Artist Mentors</span>
+                    <span class="px-3.5 py-1.5 rounded-full bg-plum-50 border border-plum-100 text-plum-900 text-xs font-semibold">Adaptive Supplies</span>
+                    <span class="px-3.5 py-1.5 rounded-full bg-plum-50 border border-plum-100 text-plum-900 text-xs font-semibold">Sensory-Friendly Spaces</span>
+                    <span class="px-3.5 py-1.5 rounded-full bg-plum-50 border border-plum-100 text-plum-900 text-xs font-semibold">Take-Home Keepsakes</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pt-5 border-t border-ivory-200 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div class="text-xs text-plum-700">
+                  <p>315 FLATBUSH AVE SUITE 113, BROOKLYN NY 11217</p>
+                </div>
+                <a href="#contact" data-route="contact" class="nav-link inline-flex items-center justify-center gap-2 bg-coral-500 hover:bg-coral-600 text-white text-sm font-semibold px-6 py-3 rounded-full shadow-sm transition">
+                  <span id="exp-cta">Nominate a Child for This Experience</span>
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 2: ABOUT US
+         ========================================================= -->
+    <section id="page-about" class="page-view" aria-labelledby="about-heading">
+      <!-- About Us Header Banner -->
+      <div class="relative bg-plum-900 text-white overflow-hidden">
+        <img
+          src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1600&q=80"
+          alt="Joyful community supporters and youth smiling together outdoors"
+          class="absolute inset-0 w-full h-full object-cover opacity-20"
+          onerror="this.style.display='none';"
+        />
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+          <span class="inline-block text-xs font-bold uppercase tracking-[0.18em] text-coral-500 mb-2">Who We Are</span>
+          <h1 id="about-heading" class="font-display text-3xl sm:text-5xl font-bold tracking-tight mb-4">
+            About A Shared Dream Foundation
+          </h1>
+          <p class="text-plum-100 text-base sm:text-lg max-w-3xl leading-relaxed">
+            A Brooklyn, New York 501(c)(3) nonprofit organization dedicated to creating unforgettable, joy-filled experiences for children facing serious challenges.
+          </p>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+
+          <!-- Left Column: Narrative & Values -->
+          <div class="lg:col-span-7 space-y-6 text-plum-900 leading-relaxed">
+            <h2 class="font-display text-2xl sm:text-3xl font-bold text-plum-900">
+              Turning Hope Into Cherished Childhood Memories
+            </h2>
+            <p>
+              When a child faces a serious illness, complex medical journey, or profound life hardship, daily routines can quickly become defined by appointments, treatments, and worry. <strong>A Shared Dream Foundation</strong> was created in Brooklyn, New York to restore the magic of childhood—crafting tailored experiences that spark laughter, confidence, and lasting hope.
+            </p>
+            <p>
+              Operating as a tax-exempt 501(c)(3) public charity (Federal EIN: <strong>45-4026946</strong>), we work closely with families, pediatric care teams, educators, and community partners to design safe, accessible, and deeply meaningful experiences at zero cost to participating families.
+            </p>
+
+            <!-- Featured About Photo Card -->
+            <div class="rounded-3xl overflow-hidden border border-plum-200/80 shadow-sm bg-gradient-to-r from-sage-700 to-plum-950">
+              <div class="aspect-[16/9] relative">
+                <img
+                  src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=1200&q=80"
+                  alt="Child smiling brightly while painting and creating joyful artwork"
+                  class="w-full h-full object-cover"
+                  onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+                />
+                <div class="hidden w-full h-full flex items-center justify-center text-white p-6 text-center">
+                  <p class="font-display text-xl font-bold">Every Child Deserves Wonder, Joy &amp; Unforgettable Memories</p>
+                </div>
+              </div>
+              <div class="bg-white p-5 border-t border-ivory-200 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-plum-800">
+                <span class="font-bold text-plum-900">Child-First Mission</span>
+                <span>Headquartered at 315 FLATBUSH AVE SUITE 113, BROOKLYN NY 11217</span>
+              </div>
+            </div>
+
+            <h3 class="font-display text-xl sm:text-2xl font-bold text-plum-900 pt-2">
+              Our Guiding Principles
+            </h3>
+            <div class="grid sm:grid-cols-2 gap-4 pt-1">
+              <div class="bg-white p-5 rounded-3xl border border-plum-100 shadow-sm">
+                <span class="inline-block text-xs font-bold text-coral-600 uppercase tracking-wider mb-1">01 &bull; Child-Centered</span>
+                <h4 class="font-display font-bold text-plum-900 mb-1.5">Tailored to Every Dream</h4>
+                <p class="text-sm text-plum-800/85">No two children are alike—we listen closely to each child's passions, sensory preferences, and physical needs.</p>
+              </div>
+              <div class="bg-sage-50 p-5 rounded-3xl border border-sage-500/20 shadow-sm">
+                <span class="inline-block text-xs font-bold text-sage-700 uppercase tracking-wider mb-1">02 &bull; Family-Inclusive</span>
+                <h4 class="font-display font-bold text-plum-900 mb-1.5">Healing Together</h4>
+                <p class="text-sm text-plum-800/85">Parents, caregivers, and siblings are welcomed into every experience so families build joyful memories side by side.</p>
+              </div>
+              <div class="bg-plum-50 p-5 rounded-3xl border border-plum-200/70 shadow-sm">
+                <span class="inline-block text-xs font-bold text-plum-700 uppercase tracking-wider mb-1">03 &bull; Safe &amp; Accessible</span>
+                <h4 class="font-display font-bold text-plum-900 mb-1.5">Thoughtful Care &amp; Privacy</h4>
+                <p class="text-sm text-plum-800/85">We prioritize physical accessibility, medical comfort, and strict protection of every child's personal privacy.</p>
+              </div>
+              <div class="bg-coral-50 p-5 rounded-3xl border border-coral-500/20 shadow-sm">
+                <span class="inline-block text-xs font-bold text-coral-700 uppercase tracking-wider mb-1">04 &bull; Accountable</span>
+                <h4 class="font-display font-bold text-plum-900 mb-1.5">Transparent Stewardship</h4>
+                <p class="text-sm text-plum-800/85">We maintain high standards of 501(c)(3) financial integrity so donors can give with full confidence.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Official Nonprofit Registry Card -->
+          <div class="lg:col-span-5">
+            <div class="bg-white rounded-3xl p-6 sm:p-8 border border-plum-200/80 shadow-md space-y-6">
+              <div class="border-b border-ivory-200 pb-4">
+                <span class="text-xs font-bold uppercase tracking-wider text-sage-700">Public Registry Profile</span>
+                <h2 class="font-display text-xl font-bold text-plum-900 mt-1">Official Organization Credentials</h2>
+              </div>
+
+              <dl class="space-y-4 text-sm">
+                <div>
+                  <dt class="text-xs font-semibold uppercase tracking-wider text-plum-700/75">Legal Organization Name</dt>
+                  <dd class="font-bold text-plum-900 text-base mt-0.5">A Shared Dream Foundation</dd>
+                </div>
+                <div>
+                  <dt class="text-xs font-semibold uppercase tracking-wider text-plum-700/75">Federal Tax ID (EIN)</dt>
+                  <dd class="font-mono font-bold text-plum-900 text-base mt-0.5">45-4026946</dd>
+                </div>
+                <div>
+                  <dt class="text-xs font-semibold uppercase tracking-wider text-plum-700/75">Tax-Exempt Classification</dt>
+                  <dd class="font-medium text-plum-900 mt-0.5">501(c)(3) Public Charity Nonprofit</dd>
+                </div>
+                <div>
+                  <dt class="text-xs font-semibold uppercase tracking-wider text-plum-700/75">Mailing Address</dt>
+                  <dd class="font-medium text-plum-900 mt-0.5">315 FLATBUSH AVE SUITE 113, BROOKLYN NY 11217</dd>
+                </div>
+                <div>
+                  <dt class="text-xs font-semibold uppercase tracking-wider text-plum-700/75">Official Contact Email</dt>
+                  <dd class="mt-0.5">
+                    <a href="mailto:media@ashareddream.bond" class="font-semibold text-coral-600 hover:underline break-all">
+                      media@ashareddream.bond
+                    </a>
+                  </dd>
+                </div>
+                <div>
+                  <dt class="text-xs font-semibold uppercase tracking-wider text-plum-700/75">Official Website Domain</dt>
+                  <dd class="font-semibold text-plum-900 mt-0.5">ashareddream.bond</dd>
+                </div>
+              </dl>
+
+              <div class="pt-2">
+                <a href="#contact" data-route="contact" class="nav-link w-full inline-flex items-center justify-center bg-plum-900 hover:bg-plum-800 text-white font-semibold py-3.5 px-5 rounded-full transition">
+                  Connect With Our Team
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 3: CONTACT US
+         ========================================================= -->
+    <section id="page-contact" class="page-view" aria-labelledby="contact-heading">
+      <div class="bg-plum-900 text-white py-14 sm:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <span class="inline-block text-xs font-bold uppercase tracking-[0.18em] text-coral-500 mb-2">Reach Out</span>
+          <h1 id="contact-heading" class="font-display text-3xl sm:text-5xl font-bold tracking-tight mb-4">
+            Contact Us
+          </h1>
+          <p class="text-plum-100 text-base sm:text-lg max-w-3xl leading-relaxed">
+            Connect with <strong>A Shared Dream Foundation</strong> to nominate a child for a dream experience, become a program partner or volunteer, or request 501(c)(3) verification.
+          </p>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12">
+
+          <!-- Left Column: Official Contact Details Card -->
+          <div class="lg:col-span-5 space-y-6">
+            <div class="bg-white rounded-3xl p-6 sm:p-8 border border-plum-200/80 shadow-md space-y-6">
+              <div>
+                <span class="inline-block text-xs font-bold uppercase tracking-wider text-coral-700 bg-coral-100 px-3 py-1 rounded-full mb-2">
+                  Official Directory
+                </span>
+                <h2 class="font-display text-2xl font-bold text-plum-900">
+                  A Shared Dream Foundation
+                </h2>
+                <p class="text-sm text-plum-800/80 mt-1">
+                  Official correspondence, media inquiries, dream nominations, and donor verification details.
+                </p>
+              </div>
+
+              <div class="space-y-5 pt-2">
+                <!-- Organization Name -->
+                <div class="flex items-start gap-3.5">
+                  <div class="w-10 h-10 rounded-2xl bg-plum-900 text-white flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="text-xs font-bold uppercase tracking-wider text-plum-700/75">Organization Name</p>
+                    <p class="font-bold text-plum-900 text-base">A Shared Dream Foundation</p>
+                  </div>
+                </div>
+
+                <!-- Email + One-Click Copy Button -->
+                <div class="flex items-start gap-3.5">
+                  <div class="w-10 h-10 rounded-2xl bg-coral-100 text-coral-700 flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                    </svg>
+                  </div>
+                  <div class="min-w-0 flex-1">
+                    <p class="text-xs font-bold uppercase tracking-wider text-plum-700/75">Email Address</p>
+                    <a href="mailto:media@ashareddream.bond" class="font-semibold text-coral-600 hover:underline break-all block mt-0.5">
+                      media@ashareddream.bond
+                    </a>
+                    <button id="copy-email-btn" type="button" class="mt-2.5 inline-flex items-center gap-1.5 text-xs font-semibold text-plum-900 bg-plum-100 hover:bg-plum-200 px-3.5 py-1.5 rounded-full transition">
+                      <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                      </svg>
+                      <span id="copy-email-label">Copy Email Address</span>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Federal EIN -->
+                <div class="flex items-start gap-3.5">
+                  <div class="w-10 h-10 rounded-2xl bg-sage-100 text-sage-700 flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="text-xs font-bold uppercase tracking-wider text-plum-700/75">Federal EIN</p>
+                    <p class="font-mono font-bold text-plum-900 text-base">45-4026946</p>
+                  </div>
+                </div>
+
+                <!-- Mailing Address -->
+                <div class="flex items-start gap-3.5">
+                  <div class="w-10 h-10 rounded-2xl bg-plum-100 text-plum-800 flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="text-xs font-bold uppercase tracking-wider text-plum-700/75">Address</p>
+                    <p class="font-bold text-plum-900 text-base">315 FLATBUSH AVE SUITE 113, BROOKLYN NY 11217</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Interactive Contact & Nomination Form -->
+          <div class="lg:col-span-7">
+            <div class="bg-white rounded-3xl p-6 sm:p-8 border border-plum-200/80 shadow-md">
+              <h2 class="font-display text-2xl font-bold text-plum-900 mb-2">Send Us a Message</h2>
+              <p class="text-sm text-plum-800/80 mb-6">
+                Whether you are a parent or guardian inquiring about a child's dream experience, a volunteer, or a donor, our team is ready to connect.
+              </p>
+
+              <!-- Validation & Confirmation Alert -->
+              <div id="contact-feedback" class="hidden mb-6 p-4 rounded-2xl border text-sm" role="status" aria-live="polite"></div>
+
+              <form id="contact-form" class="space-y-5" novalidate>
+                <div class="grid sm:grid-cols-2 gap-5">
+                  <div>
+                    <label for="contact-name" class="block text-sm font-semibold text-plum-900 mb-1.5">Full Name (Parent, Guardian, or Supporter) *</label>
+                    <input type="text" id="contact-name" name="name" required placeholder="e.g., Maya Lin" class="w-full px-4 py-3 rounded-2xl border border-plum-200 bg-plum-50/40 text-plum-900 focus:outline-none focus:ring-2 focus:ring-plum-800 focus:bg-white transition" />
+                  </div>
+                  <div>
+                    <label for="contact-email" class="block text-sm font-semibold text-plum-900 mb-1.5">Email Address *</label>
+                    <input type="email" id="contact-email" name="email" required placeholder="you@example.com" class="w-full px-4 py-3 rounded-2xl border border-plum-200 bg-plum-50/40 text-plum-900 focus:outline-none focus:ring-2 focus:ring-plum-800 focus:bg-white transition" />
+                  </div>
+                </div>
+
+                <div>
+                  <label for="contact-topic" class="block text-sm font-semibold text-plum-900 mb-1.5">Inquiry Category</label>
+                  <select id="contact-topic" name="topic" class="w-full px-4 py-3 rounded-2xl border border-plum-200 bg-plum-50/40 text-plum-900 focus:outline-none focus:ring-2 focus:ring-plum-800 focus:bg-white transition">
+                    <option value="Dream Experience Nomination (Parent / Guardian / Care Provider)">Dream Experience Nomination (Parent / Guardian / Care Provider)</option>
+                    <option value="Sponsor or Donate Toward a Child's Experience">Sponsor or Donate Toward a Child's Experience</option>
+                    <option value="Volunteer & Experience Partner Inquiry">Volunteer &amp; Experience Partner Inquiry</option>
+                    <option value="Media & 501(c)(3) Verification (EIN: 45-4026946)">Media &amp; 501(c)(3) Verification (EIN: 45-4026946)</option>
+                    <option value="General Inquiry">General Inquiry</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="contact-message" class="block text-sm font-semibold text-plum-900 mb-1.5">Message *</label>
+                  <textarea id="contact-message" name="message" rows="5" required placeholder="Tell us about your inquiry or how you would like to collaborate with A Shared Dream Foundation..." class="w-full px-4 py-3 rounded-2xl border border-plum-200 bg-plum-50/40 text-plum-900 focus:outline-none focus:ring-2 focus:ring-plum-800 focus:bg-white transition"></textarea>
+                </div>
+
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-1">
+                  <p class="text-xs text-plum-700/80">
+                    Direct email: <a href="mailto:media@ashareddream.bond" class="text-coral-600 font-semibold hover:underline">media@ashareddream.bond</a>
+                  </p>
+                  <button type="submit" class="inline-flex items-center justify-center gap-2 bg-coral-500 hover:bg-coral-600 text-white font-semibold px-7 py-3.5 rounded-full shadow-sm transition">
+                    <span>Send Message</span>
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
+                    </svg>
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 4: PRIVACY POLICY (INCLUDING CHILD PRIVACY & COPPA)
+         ========================================================= -->
+    <section id="page-privacy" class="page-view" aria-labelledby="privacy-heading">
+      <div class="bg-plum-900 text-white py-14 sm:py-16">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <span class="inline-block text-xs font-bold uppercase tracking-[0.18em] text-coral-500 mb-2">Legal &amp; Child Safeguarding</span>
+          <h1 id="privacy-heading" class="font-display text-3xl sm:text-4xl font-bold tracking-tight mb-3">
+            Privacy Policy
+          </h1>
+          <p class="text-plum-200 text-sm sm:text-base">
+            Effective Date: January 1, 2026 &bull; Official Domain: <strong>ashareddream.bond</strong>
+          </p>
+        </div>
+      </div>
+
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+        <div class="bg-white rounded-3xl p-6 sm:p-10 border border-plum-200/80 shadow-md space-y-8 text-plum-900 leading-relaxed">
+
+          <div class="p-4 sm:p-5 rounded-2xl bg-sage-50 border border-sage-500/25 text-sm text-plum-900">
+            <strong>A Shared Dream Foundation</strong> (Federal EIN: <strong>45-4026946</strong>), located at <strong>315 FLATBUSH AVE SUITE 113, BROOKLYN NY 11217</strong>, is deeply committed to protecting the privacy, dignity, and safety of every child, parent, guardian, donor, and website visitor. This Privacy Policy governs information collected via <strong>ashareddream.bond</strong>.
+          </div>
+
+          <section class="space-y-3">
+            <h2 class="font-display text-xl font-bold text-plum-900">1. Children's Privacy &amp; COPPA Compliance</h2>
+            <p>
+              Because our mission serves children facing serious challenges, safeguarding youth privacy is our highest priority. In strict accordance with the Children's Online Privacy Protection Act (COPPA):
+            </p>
+            <ul class="list-disc pl-6 space-y-2 text-sm sm:text-base">
+              <li><strong>No Direct Online Collection from Children Under 13:</strong> We do not knowingly collect, solicit, or store personal information directly from children under the age of 13 through <strong>ashareddream.bond</strong>.</li>
+              <li><strong>Parent or Legal Guardian Submissions Only:</strong> All dream nominations, experience requests, and family coordination details must be submitted exclusively by a parent, legal guardian, or authorized pediatric care professional with verifiable parental consent.</li>
+              <li><strong>Immediate Removal:</strong> If we ever become aware that personal data from a child under 13 was submitted without verified parental consent, we will promptly and permanently delete that information from our records.</li>
+            </ul>
+          </section>
+
+          <section class="space-y-3">
+            <h2 class="font-display text-xl font-bold text-plum-900">2. Information We Collect</h2>
+            <p>We collect only information voluntarily provided by adults to deliver our charitable programs:</p>
+            <ul class="list-disc pl-6 space-y-2 text-sm sm:text-base">
+              <li><strong>Contact &amp; Nomination Inquiries:</strong> Adult contact name, email address, inquiry category, and message content submitted via our contact form or sent to <a href="mailto:media@ashareddream.bond" class="text-coral-600 underline">media@ashareddream.bond</a>.</li>
+              <li><strong>Volunteer &amp; Partner Coordination:</strong> Contact information and background verification details provided by prospective adult volunteers and program partners.</li>
+              <li><strong>Donor Records:</strong> Donor name, contact details, and contribution records maintained solely to issue IRS 501(c)(3) tax receipts under EIN <strong>45-4026946</strong>. Payment card numbers are handled exclusively by PCI-compliant third-party processors and are never stored on our servers.</li>
+              <li><strong>Standard Technical Logs:</strong> Non-identifying browser type, device category, and aggregated traffic metrics used strictly to maintain website accessibility and security.</li>
+            </ul>
+          </section>
+
+          <section class="space-y-3">
+            <h2 class="font-display text-xl font-bold text-plum-900">3. Strict Non-Sale &amp; Confidentiality Commitment</h2>
+            <p>
+              <strong>A Shared Dream Foundation</strong> does <strong>not</strong> sell, rent, trade, or lease personal information, family records, or donor lists to third-party marketers, advertisers, or data brokers. We never publish photographs, stories, or identifying details of any participating child without explicit, written consent from the child's parent or legal guardian.
+            </p>
+          </section>
+
+          <section class="space-y-3">
+            <h2 class="font-display text-xl font-bold text-plum-900">4. Data Security &amp; Retention</h2>
+            <p>
+              We utilize HTTPS/TLS encryption, restricted access controls, and administrative safeguards to protect submitted information against unauthorized access or disclosure. Personal records are retained only as long as required to coordinate charitable experiences or comply with New York State and federal nonprofit recordkeeping laws.
+            </p>
+          </section>
+
+          <section class="space-y-3">
+            <h2 class="font-display text-xl font-bold text-plum-900">5. Governing Law &amp; Privacy Contact</h2>
+            <p>
+              This Privacy Policy is governed by the laws of the <strong>State of New York</strong>. Parents, guardians, donors, and visitors may review, update, or request deletion of their personal records at any time:
+            </p>
+            <div class="bg-plum-50 p-4 rounded-2xl border border-plum-100 text-sm space-y-1">
+              <p><strong>Organization:</strong> A Shared Dream Foundation</p>
+              <p><strong>Federal EIN:</strong> 45-4026946</p>
+              <p><strong>Email:</strong> <a href="mailto:media@ashareddream.bond" class="text-coral-600 font-semibold hover:underline">media@ashareddream.bond</a></p>
+              <p><strong>Mailing Address:</strong> 315 FLATBUSH AVE SUITE 113, BROOKLYN NY 11217</p>
+            </div>
+          </section>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 5: TERMS OF USE
+         ========================================================= -->
+    <section id="page-terms" class="page-view" aria-labelledby="terms-heading">
+      <div class="bg-plum-900 text-white py-14 sm:py-16">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <span class="inline-block text-xs font-bold uppercase tracking-[0.18em] text-coral-500 mb-2">Legal &amp; Governance</span>
+          <h1 id="terms-heading" class="font-display text-3xl sm:text-4xl font-bold tracking-tight mb-3">
+            Terms of Use
+          </h1>
+          <p class="text-plum-200 text-sm sm:text-base">
+            Effective Date: January 1, 2026 &bull; Official Domain: <strong>ashareddream.bond</strong>
+          </p>
+        </div>
+      </div>
+
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+        <div class="bg-white rounded-3xl p-6 sm:p-10 border border-plum-200/80 shadow-md space-y-8 text-plum-900 leading-relaxed">
+
+          <section class="space-y-3">
+            <h2 class="font-display text-xl font-bold text-plum-900">1. Acceptance of Terms</h2>
+            <p>
+              Welcome to <strong>ashareddream.bond</strong>, the official website of <strong>A Shared Dream Foundation</strong> (Federal EIN: <strong>45-4026946</strong>). By accessing or using this website, you agree to comply with and be bound by these Terms of Use and our Privacy Policy. If you do not agree with these Terms, please discontinue use of the site.
+            </p>
+          </section>
+
+          <section class="space-y-3">
+            <h2 class="font-display text-xl font-bold text-plum-900">2. Charitable Purpose &amp; Program Eligibility</h2>
+            <p>
+              This website is operated exclusively for charitable and educational purposes to create uplifting experiences for children facing serious medical, physical, or life challenges. Dream experience nominations are reviewed based on eligibility guidelines, safety considerations, and charitable resource availability.
+            </p>
+          </section>
+
+          <section class="space-y-3">
+            <h2 class="font-display text-xl font-bold text-plum-900">3. Permitted &amp; Prohibited Conduct</h2>
+            <p>Visitors agree to use <strong>ashareddream.bond</strong> lawfully and respectfully. You agree not to:</p>
+            <ul class="list-disc pl-6 space-y-2 text-sm sm:text-base">
+              <li>Submit false, misleading, defamatory, or unauthorized information through our contact forms.</li>
+              <li>Submit personal information about a minor without being the child's parent, legal guardian, or authorized representative.</li>
+              <li>Attempt to disrupt, overload, probe, or compromise the technical security or availability of the website.</li>
+              <li>Use automated scrapers, bots, or harvesting tools to extract email addresses or site content for commercial solicitation.</li>
+            </ul>
+          </section>
+
+          <section class="space-y-3">
+            <h2 class="font-display text-xl font-bold text-plum-900">4. Intellectual Property</h2>
+            <p>
+              All text, organizational branding, logos, original graphics, and layouts published on <strong>ashareddream.bond</strong> are the property of <strong>A Shared Dream Foundation</strong> unless otherwise credited. You may share or quote public informational materials for non-commercial community, educational, or journalistic purposes with attribution to <strong>A Shared Dream Foundation</strong>.
+            </p>
+          </section>
+
+          <section class="space-y-3">
+            <h2 class="font-display text-xl font-bold text-plum-900">5. External Links &amp; Disclaimer of Warranties</h2>
+            <p>
+              Our website may reference partner venues, cultural institutions, or peer nonprofits. We do not control and are not responsible for the content or privacy practices of external websites. This website is provided on an "as is" and "as available" basis without warranties of any kind, express or implied.
+            </p>
+          </section>
+
+          <section class="space-y-3">
+            <h2 class="font-display text-xl font-bold text-plum-900">6. Governing Law &amp; Contact Information</h2>
+            <p>
+              These Terms of Use shall be governed by and construed in accordance with the laws of the <strong>State of New York</strong>, without regard to its conflict of law principles. Questions regarding these Terms may be directed to:
+            </p>
+            <div class="bg-plum-50 p-4 rounded-2xl border border-plum-100 text-sm space-y-1">
+              <p><strong>A Shared Dream Foundation</strong> (EIN: 45-4026946)</p>
+              <p><strong>Email:</strong> <a href="mailto:media@ashareddream.bond" class="text-coral-600 font-semibold hover:underline">media@ashareddream.bond</a></p>
+              <p><strong>Mailing Address:</strong> 315 FLATBUSH AVE SUITE 113, BROOKLYN NY 11217</p>
+            </div>
+          </section>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Site-Wide Footer -->
+  <footer class="bg-plum-950 text-plum-200 border-t border-plum-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+      <div class="grid md:grid-cols-12 gap-10 pb-10 border-b border-plum-800">
+
+        <!-- Organization Identity -->
+        <div class="md:col-span-5 space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-coral-500 flex items-center justify-center text-white shrink-0">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z" />
+              </svg>
+            </div>
+            <div>
+              <p class="font-display font-bold text-white text-base tracking-tight">A Shared Dream Foundation</p>
+              <p class="text-xs text-plum-200/75">ashareddream.bond</p>
+            </div>
+          </div>
+          <p class="text-sm text-plum-200/80 leading-relaxed">
+            Dedicated to creating unforgettable experiences for children facing serious challenges—sparking joy, resilience, and lasting family memories.
+          </p>
+          <div class="text-xs text-plum-100 space-y-1 pt-1">
+            <p><span class="text-plum-200/70">Federal EIN:</span> <strong class="text-white font-mono">45-4026946</strong></p>
+            <p><span class="text-plum-200/70">Address:</span> 315 FLATBUSH AVE SUITE 113, BROOKLYN NY 11217</p>
+            <p>
+              <span class="text-plum-200/70">Email:</span>
+              <a href="mailto:media@ashareddream.bond" class="text-coral-100 hover:text-white underline">
+                media@ashareddream.bond
+              </a>
+            </p>
+          </div>
+        </div>
+
+        <!-- Navigation Links -->
+        <div class="md:col-span-3 space-y-3">
+          <h3 class="text-xs font-bold uppercase tracking-wider text-white">Navigation</h3>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#home" data-route="home" class="nav-link hover:text-white transition">Home</a></li>
+            <li><a href="#about" data-route="about" class="nav-link hover:text-white transition">About Us</a></li>
+            <li><a href="#contact" data-route="contact" class="nav-link hover:text-white transition">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Governance & Policies -->
+        <div class="md:col-span-4 space-y-3">
+          <h3 class="text-xs font-bold uppercase tracking-wider text-white">Governance &amp; Legal</h3>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#privacy" data-route="privacy" class="nav-link hover:text-white transition">Privacy Policy</a></li>
+            <li><a href="#terms" data-route="terms" class="nav-link hover:text-white transition">Terms of Use</a></li>
+          </ul>
+          <p class="text-xs text-plum-200/75 pt-2 leading-relaxed">
+            A Shared Dream Foundation (EIN: 45-4026946) is a 501(c)(3) nonprofit organization operating in accordance with the laws of the State of New York.
+          </p>
+        </div>
+
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-plum-200/70">
+        <p>&copy; <span id="current-year">2026</span> A Shared Dream Foundation. All rights reserved.</p>
+        <p>Official Website: <span class="text-plum-100 font-medium">ashareddream.bond</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Client-Side Routing & Interactive Logic -->
+  <script>
+    (function () {
+      const VALID_ROUTES = ['home', 'about', 'contact', 'privacy', 'terms'];
+      const pageViews = document.querySelectorAll('.page-view');
+      const navLinks = document.querySelectorAll('.nav-link');
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('menu-icon-open');
+      const iconClose = document.getElementById('menu-icon-close');
+
+      // Dynamic copyright year
+      const yearEl = document.getElementById('current-year');
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+      // Hash-based multi-page navigation
+      function navigateTo(route, updateHash = true) {
+        const targetRoute = VALID_ROUTES.includes(route) ? route : 'home';
+
+        pageViews.forEach((section) => {
+          section.classList.toggle('active', section.id === `page-${targetRoute}`);
+        });
+
+        navLinks.forEach((link) => {
+          const linkRoute = link.getAttribute('data-route');
+          const isHeaderDesktopLink = link.closest('header nav');
+          const isMobileLink = link.classList.contains('mobile-nav-item');
+
+          if (isHeaderDesktopLink) {
+            if (linkRoute === targetRoute) {
+              link.classList.add('bg-plum-900', 'text-white', 'shadow-sm');
+              link.classList.remove('text-plum-800', 'hover:text-plum-900', 'hover:bg-white');
+            } else {
+              link.classList.remove('bg-plum-900', 'text-white', 'shadow-sm');
+              link.classList.add('text-plum-800', 'hover:text-plum-900', 'hover:bg-white');
+            }
+          }
+
+          if (isMobileLink) {
+            if (linkRoute === targetRoute) {
+              link.classList.add('bg-plum-100', 'text-plum-900');
+              link.classList.remove('text-plum-800', 'hover:bg-plum-50');
+            } else {
+              link.classList.remove('bg-plum-100', 'text-plum-900');
+              link.classList.add('text-plum-800', 'hover:bg-plum-50');
+            }
+          }
+        });
+
+        if (updateHash) {
+          history.replaceState(null, '', `#${targetRoute}`);
+        }
+
+        if (mobileMenu && !mobileMenu.classList.contains('hidden')) {
+          mobileMenu.classList.add('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', 'false');
+          iconOpen.classList.remove('hidden');
+          iconClose.classList.add('hidden');
+        }
+
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      navLinks.forEach((link) => {
+        link.addEventListener('click', (e) => {
+          const route = link.getAttribute('data-route');
+          if (route) {
+            e.preventDefault();
+            navigateTo(route, true);
+          }
+        });
+      });
+
+      if (mobileMenuBtn && mobileMenu) {
+        mobileMenuBtn.addEventListener('click', () => {
+          const isHidden = mobileMenu.classList.toggle('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+          iconOpen.classList.toggle('hidden', !isHidden);
+          iconClose.classList.toggle('hidden', isHidden);
+        });
+      }
+
+      window.addEventListener('hashchange', () => {
+        const hashRoute = window.location.hash.replace('#', '').toLowerCase();
+        navigateTo(hashRoute || 'home', false);
+      });
+
+      const initialRoute = window.location.hash.replace('#', '').toLowerCase() || 'home';
+      navigateTo(initialRoute, false);
+
+      // Interactive Split Visual Experience Explorer
+      const experienceData = {
+        arts: {
+          title: 'Private Art & Music Discovery Workshops',
+          badge: 'Creative Spark',
+          image: 'https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=900&q=80',
+          alt: 'Creative Arts Dream Experience Preview',
+          desc: 'Children collaborate one-on-one with local Brooklyn artists, musicians, and storytellers—receiving custom art kits, adaptive instruments, and framed keepsakes of their creations.',
+          highlights: ['1-on-1 Artist Mentors', 'Adaptive Supplies', 'Sensory-Friendly Spaces', 'Take-Home Keepsakes'],
+          cta: 'Nominate a Child for Creative Arts'
+        },
+        nature: {
+          title: 'Accessible Botanical & Waterfront Nature Days',
+          badge: 'Outdoor Wonder',
+          image: 'https://images.unsplash.com/photo-1472162072942-cd5147eb3902?auto=format&fit=crop&w=900&q=80',
+          alt: 'Outdoor and Nature Dream Experience Preview',
+          desc: 'Guided garden walks, private harbor boat tours, aquarium behind-the-scenes visits, and picnic outings tailored with full mobility and comfort support.',
+          highlights: ['Wheelchair-Accessible Routes', 'Private Guided Tours', 'Family Picnic Included', 'Door-to-Door Transit'],
+          cta: 'Nominate a Child for Nature Day'
+        },
+        celebrations: {
+          title: 'Custom Milestone & Dream Day Celebrations',
+          badge: 'Unforgettable Joy',
+          image: 'https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=900&q=80',
+          alt: 'Dream Day Celebration Experience Preview',
+          desc: 'Personalized dream days crafted around what lights up a child’s imagination—from private museum mornings and sports VIP welcomes to festive birthday celebrations.',
+          highlights: ['Personalized Theme', 'Professional Keepsake Photos', 'VIP Venue Access', 'Zero Cost to Families'],
+          cta: 'Nominate a Child for a Dream Day'
+        },
+        respite: {
+          title: 'Restorative Family Respite & Cultural Weekend Stays',
+          badge: 'Family Togetherness',
+          image: 'https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=900&q=80',
+          alt: 'Family Respite Getaway Experience Preview',
+          desc: 'Curated local hotel getaways, family theater tickets, and welcoming restaurant evenings allowing parents, siblings, and children to unwind together.',
+          highlights: ['Accessible Accommodations', 'Sibling Activities', 'Family Dining Vouchers', 'Dedicated Care Concierge'],
+          cta: 'Nominate a Family for Respite'
+        }
+      };
+
+      const expTabs = document.querySelectorAll('.exp-tab');
+      const expTitle = document.getElementById('exp-title');
+      const expBadge = document.getElementById('exp-badge');
+      const expDesc = document.getElementById('exp-desc');
+      const expHighlights = document.getElementById('exp-highlights');
+      const expCta = document.getElementById('exp-cta');
+      const expImage = document.getElementById('exp-image');
+
+      expTabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const key = tab.getAttribute('data-exp');
+          const content = experienceData[key];
+          if (!content) return;
+
+          expTabs.forEach((btn) => {
+            const isSelected = btn === tab;
+            btn.classList.toggle('bg-plum-900', isSelected);
+            btn.classList.toggle('text-white', isSelected);
+            btn.classList.toggle('text-plum-800', !isSelected);
+            btn.classList.toggle('hover:bg-plum-50', !isSelected);
+          });
+
+          if (expTitle) expTitle.textContent = content.title;
+          if (expBadge) expBadge.textContent = content.badge;
+          if (expDesc) expDesc.textContent = content.desc;
+          if (expCta) expCta.textContent = content.cta;
+          if (expImage) {
+            expImage.style.display = 'block';
+            if (expImage.nextElementSibling) {
+              expImage.nextElementSibling.classList.add('hidden');
+            }
+            expImage.src = content.image;
+            expImage.alt = content.alt;
+          }
+          if (expHighlights) {
+            expHighlights.innerHTML = content.highlights
+              .map((item) => `<span class="px-3.5 py-1.5 rounded-full bg-plum-50 border border-plum-100 text-plum-900 text-xs font-semibold">${item}</span>`)
+              .join('');
+          }
+        });
+      });
+
+      // One-Click Copy Email on Contact Page
+      const copyEmailBtn = document.getElementById('copy-email-btn');
+      const copyEmailLabel = document.getElementById('copy-email-label');
+      if (copyEmailBtn && copyEmailLabel) {
+        copyEmailBtn.addEventListener('click', () => {
+          const emailText = 'media@ashareddream.bond';
+          const tempArea = document.createElement('textarea');
+          tempArea.value = emailText;
+          tempArea.style.position = 'fixed';
+          tempArea.style.opacity = '0';
+          document.body.appendChild(tempArea);
+          tempArea.select();
+          try {
+            document.execCommand('copy');
+            copyEmailLabel.textContent = 'Copied to Clipboard!';
+            setTimeout(() => {
+              copyEmailLabel.textContent = 'Copy Email Address';
+            }, 2500);
+          } catch (err) {
+            copyEmailLabel.textContent = emailText;
+          }
+          document.body.removeChild(tempArea);
+        });
+      }
+
+      // Interactive Contact Form Validation & Confirmation
+      const contactForm = document.getElementById('contact-form');
+      const contactFeedback = document.getElementById('contact-feedback');
+      if (contactForm && contactFeedback) {
+        contactForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+
+          const name = document.getElementById('contact-name').value.trim();
+          const email = document.getElementById('contact-email').value.trim();
+          const topic = document.getElementById('contact-topic').value;
+          const message = document.getElementById('contact-message').value.trim();
+
+          if (!name || !email || !message) {
+            contactFeedback.className = 'mb-6 p-4 rounded-2xl border border-coral-500 bg-coral-50 text-coral-700 text-sm font-medium';
+            contactFeedback.textContent = 'Please complete your name, email address, and message before submitting.';
+            contactFeedback.classList.remove('hidden');
+            return;
+          }
+
+          const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+          if (!emailRegex.test(email)) {
+            contactFeedback.className = 'mb-6 p-4 rounded-2xl border border-coral-500 bg-coral-50 text-coral-700 text-sm font-medium';
+            contactFeedback.textContent = 'Please enter a valid email address.';
+            contactFeedback.classList.remove('hidden');
+            return;
+          }
+
+          const safeName = name.replace(/</g, '&lt;').replace(/>/g, '&gt;');
+          const safeTopic = topic.replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+          contactFeedback.className = 'mb-6 p-4 rounded-2xl border border-sage-600 bg-sage-50 text-plum-900 text-sm';
+          contactFeedback.innerHTML = `
+            <p class="font-bold mb-1">Thank you, ${safeName}!</p>
+            <p>Your inquiry regarding <strong>${safeTopic}</strong> has been received by <strong>A Shared Dream Foundation</strong>. For immediate correspondence, you may also write directly to <a href="mailto:media@ashareddream.bond" class="text-coral-600 underline font-semibold">media@ashareddream.bond</a>.</p>
+          `;
+          contactFeedback.classList.remove('hidden');
+          contactForm.reset();
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
